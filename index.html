@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ideal Car Form</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <header>
+        <h1>
+            <img src="carlogo.jpg" alt="Car Logo">
+            Ideal Car - Car Finders Inc
+        </h1>
+    </header>
+
+    <form method="get">
+
+        <!-- Basic Information -->
+        <fieldset>
+            <legend>Customer Information</legend>
+
+            <label for="customerName">
+                Customer Name
+                <input
+                    type="text"
+                    id="customerName"
+                    name="customerName"
+                    required
+                    placeholder="Enter full name"
+                >
+            </label>
+
+            <label for="license">
+                Driver License Number
+                <input
+                    type="text"
+                    id="license"
+                    name="license"
+                    required
+                    placeholder="ABC123456"
+                >
+            </label>
+        </fieldset>
+
+        <!-- Car Preferences -->
+        <fieldset>
+            <legend>Car Preferences</legend>
+
+            <label for="manufacturer">
+                Manufacturer
+                <select id="manufacturer" name="manufacturer" required>
+                    <option value="">Choose One</option>
+                    <option value="toyota">Toyota</option>
+                    <option value="ford">Ford</option>
+                    <option value="honda">Honda</option>
+                    <option value="bmw">Chevrolet</option>
+                    <option value="tesla">Jeep</option>
+                </select>
+            </label>
+
+            <label for="carColour">
+                Preferred Colour
+                <input
+                    type="color"
+                    id="carColour"
+                    name="carColour"
+                >
+            </label>
+        </fieldset>
+
+        <!-- Drive Options -->
+        <fieldset>
+            <legend>Drive Options</legend>
+
+            <input type="checkbox" id="fwd" name="drive" value="FWD">
+            <label for="fwd">Front Wheel Drive</label>
+
+            <input type="checkbox" id="rwd" name="drive" value="RWD">
+            <label for="rwd">Rear Wheel Drive</label>
+
+            <input type="checkbox" id="awd" name="drive" value="AWD">
+            <label for="awd">All Wheel Drive</label>
+
+            <input type="checkbox" id="fourwd" name="drive" value="4WD">
+            <label for="fourwd">4 Wheel Drive</label>
+        </fieldset>
+
+        <!-- Additional Category #1 -->
+        <fieldset>
+            <legend>Fuel Type</legend>
+
+            <input type="radio" id="gas" name="fuel" value="gas">
+            <label for="gas">Gas</label>
+
+            <input type="radio" id="electric" name="fuel" value="electric">
+            <label for="electric">Electric</label>
+
+            <input type="radio" id="hybrid" name="fuel" value="hybrid">
+            <label for="hybrid">Hybrid</label>
+        </fieldset>
+
+        <!-- Additional Category #2 -->
+        <fieldset>
+            <legend>Vehicle Type</legend>
+
+            <select id="vehicleType" name="vehicleType">
+                <option>Sedan</option>
+                <option>SUV</option>
+                <option>Truck</option>
+                <option>Coupe</option>
+                <option>Hatchback</option>
+            </select>
+        </fieldset>
+
+        <!-- Comments -->
+        <fieldset>
+            <legend>Additional Comments</legend>
+
+            <label for="comments">
+                Notes About Your Ideal Car
+                <textarea
+                    id="comments"
+                    name="comments"
+                    placeholder="Tell us more about your ideal car..."
+                ></textarea>
+            </label>
+        </fieldset>
+
+        <button type="submit">
+            Find My Ideal Car
+        </button>
+
+    </form>
+
+</body>
+</html>
